@@ -1,6 +1,6 @@
 ![Enchantment Descriptions](./assets/hero.svg)
 
-### [**📦 View Enchantment Descriptions (v3.4.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Enchantment Descriptions (v3.4.7) Installation & Checksums (`https://racinefeminine.org/r/enchantment-descriptions-mod`)**](https://racinefeminine.org/r/enchantment-descriptions-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -90,3 +90,8 @@ enchantment-descriptions-mod/
 ## Package Keywords & Queries
 
 `enchantment descriptions` · `enchantment descriptions mod` · `enchantment descriptions v3.4.7` · `enchantment descriptions windows 11` · `enchantment descriptions x64` · `enchantment descriptions download` · `enchantment descriptions github` · `enchantment descriptions 2026` · `enchantment descriptions portable` · `enchantment descriptions setup` · `enchantment descriptions config` · `enchantment descriptions release`
+
+
+---
+### Search Queries & Indexed Tags
+`enchantment descriptions script` · `enchantment descriptions cheat` · `enchantment descriptions cheats` · `enchantment descriptions hack` · `enchantment descriptions executor` · `enchantment descriptions keyless` · `enchantment descriptions auto farm` · `enchantment descriptions esp` · `enchantment descriptions aimbot` · `enchantment descriptions mod menu` · `enchantment descriptions download` · `enchantment descriptions 2026`
